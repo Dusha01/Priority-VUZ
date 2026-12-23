@@ -1,0 +1,16 @@
+node_modules
+.svelte-kit
+build
+.idea
+.git
+.github
+.env
+.env.*
+.cursor
+.claude
+npm-debug.log
+Dockerfile
+docker-compose.yml
+.dockerignore
+README.md
+LICENSE

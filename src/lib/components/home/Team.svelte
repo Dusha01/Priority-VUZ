@@ -1,5 +1,20 @@
 <script lang="ts">
     import { onMount } from 'svelte';
+    import Burovtsev from '../../assets/humans/Burovtsev.jpg';
+    import Yedigaryan from '../../assets/humans/Yedigaryan.jpg';
+    import Plyaskin from '../../assets/humans/Plyaskin.jpg';
+    import Ignatenko from '../../assets/humans/Ignatenko.jpg';
+    import Kushniruk from '../../assets/humans/Kushniruk.jpg';
+    import Korol from '../../assets/humans/Korol.jpg';
+    import Himich from '../../assets/humans/Himich.jpg';
+    import Ponomarchuk from '../../assets/humans/Ponomarchuk.jpg';
+    import Keyno from '../../assets/humans/Keyno.jpg';
+    import Barchukov from '../../assets/humans/Barchukov.jpg';
+    import Davyduv from '../../assets/humans/Davyduv.jpg';
+    import Lukyanchuk from '../../assets/humans/Lukyanchuk.jpg';
+    import Tryapkin from '../../assets/humans/Tryapkin.jpg';
+    import kudryavcev from '../../assets/humans/kudryavcev.jpg';
+    import Komarova from '../../assets/humans/Komarova.jpg';
 
     let isVisible = false;
     let sectionRef: HTMLElement;
@@ -29,77 +44,77 @@
         {
             name: "Владимир Буровцев",
             title: "Ректор, руководитель программы развития",
-            imageUrl: "/src/lib/assets/humans/Burovtsev.jpg",
+            imageUrl: Burovtsev,
         },
         {
             name: "Аркадий Едигарян",
             title: "Первый проректор",
-            imageUrl: "/src/lib/assets/humans/Yedigaryan.jpg",
+            imageUrl: Yedigaryan,
         },
         {
             name: "Артём Пляскин",
             title: "Проректор по учебной работе",
-            imageUrl: "/src/lib/assets/humans/Plyaskin.jpg",
+            imageUrl: Plyaskin,
         },
         {
             name: "Иван Игнатенко",
             title: "Проректор по научной работе",
-            imageUrl: "/src/lib/assets/humans/Ignatenko.jpg",
+            imageUrl: Ignatenko,
         },
         {
             name: "Алексей Кушнирук",
             title: "Руководитель проектного офиса",
-            imageUrl: "/src/lib/assets/humans/Kushniruk.jpg",
+            imageUrl: Kushniruk,
         },
         {
             name: "Роман Король",
             title: "Руководитель направления стратегического проекта «Исследовательская лаборатория по транспортным технологиям и логистическому взаимодействию»",
-            imageUrl: "/src/lib/assets/humans/Korol.jpg",
+            imageUrl: Korol,
         },
         {
             name: "Елена Химич",
             title: "Руководитель направления стратегического проекта «Лаборатория маркетинговых исследований транспортного комплекса Дальневосточного региона»",
-            imageUrl: "/src/lib/assets/humans/Himich.jpg",
+            imageUrl: Himich,
         },
         {
             name: "Юлия Пономарчук",
             title: "Руководитель направления стратегического проекта «IT-лаборатория аналитики и прогнозирования транспортных процессов и логистики»",
-            imageUrl: "/src/lib/assets/humans/Ponomarchuk.jpg",
+            imageUrl: Ponomarchuk,
         },
         {
             name: "Максим Кейно",
             title: "Руководитель направления стратегического проекта «Лаборатория интеллектуальных тормозных систем для вождения тяжеловесных поездов в условиях БАМа и субарктической зоны»",
-            imageUrl: "/src/lib/assets/humans/Keyno.jpg",
+            imageUrl: Keyno,
         },
         {
             name: "Алексей Барчуков",
             title: "Руководитель направления стратегического проекта «Инженерная экономика»",
-            imageUrl: "/src/lib/assets/humans/Barchukov.jpg",
+            imageUrl: Barchukov,
         },
         {
             name: "Юрий Давыдов",
             title: "Руководитель направления стратегического проекта «Лаборатория управления надёжностью технических систем в условиях работы в Северной и Арктической зонах»",
-            imageUrl: "/src/lib/assets/humans/Davyduv.jpg",
+            imageUrl: Davyduv,
         },
         {
             name: "Александр Лукьянчук",
             title: "Руководитель направления стратегического проекта «Лаборатория новых технологий и материалов для восстановления и создания объектов транспортной инфраструктуры и подвижного состава»",
-            imageUrl: "/src/lib/assets/humans/Lukyanchuk.jpg",
+            imageUrl: Lukyanchuk,
         },
         {
             name: "Евгений Трапкин",
             title: "Руководитель направления стратегического проекта «Цифровые электрические системы и инфраструктура»",
-            imageUrl: "/src/lib/assets/humans/Tryapkin.jpg",
+            imageUrl: Tryapkin,
         },
         {
             name: "Сергей Кудрявцев",
             title: "Руководитель направления стратегического проекта «Лаборатория геотехнического строительства на промерзающих многолетнемерзлых и оттаивающих грунтах в ДФО и Арктике»",
-            imageUrl: "/src/lib/assets/humans/kudryavcev.jpg",
+            imageUrl: kudryavcev,
         },
         {
             name: "Валентина Комарова",
             title: "Руководитель направления стратегического проекта «Университет кадровых трансформаций»",
-            imageUrl: "/src/lib/assets/humans/Komarova.jpg",
+            imageUrl: Komarova,
         },
     ];
 </script>

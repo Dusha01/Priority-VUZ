@@ -95,7 +95,7 @@
     });
 </script>
 
-<section id="StrategicProject" class="py-6 sm:py-8 bg-gray-50" bind:this={sectionRef}>
+<section id="strategic-project-infrastructure" class="py-6 sm:py-8 bg-gray-50" bind:this={sectionRef}>
     <div class="container mx-auto px-4 sm:px-6">
         <!-- Вертикальный заголовок для больших экранов -->
         <div class="hidden lg:flex xl:hidden items-center justify-center mb-6 transition-all duration-700 ease-out"

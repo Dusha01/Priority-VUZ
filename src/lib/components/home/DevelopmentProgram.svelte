@@ -2,6 +2,7 @@
     import { onMount } from "svelte";
     import documentIcon from '../../assets/icons/document.png'
     import { goto } from "$app/navigation";
+    import { base } from "$app/paths";
     
     type DocumentItem = {
         href: string;
@@ -36,12 +37,8 @@
         isDropdownOpen = !isDropdownOpen;
     };
 
-    const openProjectPage = () => {
-        console.log("Opening project page");
-    };
-
     const openProposalForm = () => {
-        window.open('https://forms.yandex.ru/u/65adc190c09c0298cfc3690e/?iframe=1', '_blank');;
+        window.open('https://forms.yandex.ru/u/65adc190c09c0298cfc3690e/?iframe=1', '_blank', 'noopener,noreferrer');
     };
 
     onMount(() => {
@@ -77,7 +74,7 @@
             class:translate-y-10={!isVisible}
             class:opacity-100={isVisible}
             class:translate-y-0={isVisible}>
-            <a href="https://dvgups.ru/prioritet-2030-dalnij-vostok/DevelopmentProgramV3.pdf" target="_blank" class="group">
+            <a href="https://dvgups.ru/prioritet-2030-dalnij-vostok/DevelopmentProgramV3.pdf" target="_blank" rel="noopener noreferrer" class="group">
                 <div class="page-bottom_div bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 border-l-4 border-blue-500">
                     <p class="text-lg font-medium text-gray-800 group-hover:text-blue-600 transition-colors duration-300">
                         Программа развития университета
@@ -111,7 +108,7 @@
                     class:max-h-[500px]={isDropdownOpen}>
                     <div class="bg-white rounded-md shadow-lg z-50 border border-gray-200 w-full">
                         {#each localDocuments as doc}
-                            <a href={doc.href} target="_blank" class="group block">
+                            <a href={doc.href} target="_blank" rel="noopener noreferrer" class="group block">
                                 <div class="p-4 hover:bg-gray-50 transition-colors duration-200 border-b border-gray-100 last:border-b-0">
                                     <p class="text-gray-700 group-hover:text-blue-600 transition-colors duration-300">
                                         {doc.text}
@@ -130,7 +127,7 @@
             class:opacity-100={isVisible}
             class:translate-y-0={isVisible}>
             <button 
-                on:click={() => goto('/documents')}
+                on:click={() => goto(`${base}/documents`)}
                 class="dropbtn2 w-full bg-blue-600 text-white py-3 px-6 rounded-lg text-left font-medium hover:bg-blue-700 transition-colors duration-300">
                 Положения о реализуемых проектах
             </button>
@@ -156,7 +153,7 @@
             <h3 class="text-2xl font-bold text-gray-800 mb-6">Отчеты</h3>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {#each reports as report}
-                    <a href={report.href} target="_blank" class="group">
+                    <a href={report.href} target="_blank" rel="noopener noreferrer" class="group">
                         <div class="reports__item bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 flex items-center">
                             <img src={report.icon} alt="Document" class="w-10 h-10 mr-4">
                             <span class="text-gray-800 font-medium group-hover:text-blue-600 transition-colors duration-300">

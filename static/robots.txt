@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dusha01.github.io/Priority-VUZ/sitemap.xml

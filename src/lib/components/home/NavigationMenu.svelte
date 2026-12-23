@@ -100,7 +100,7 @@
             <a href="#team" class="block px-4 py-2 rounded-full hover:bg-gray-100 transition whitespace-nowrap" on:click={closeMobileMenu}>
                 <span>КОМАНДА</span>
             </a>
-            <a href="#StrategicProject" class="block px-4 py-2 rounded-full hover:bg-gray-100 transition whitespace-nowrap" on:click={closeMobileMenu}>
+            <a href="#strategic-project-logistics" class="block px-4 py-2 rounded-full hover:bg-gray-100 transition whitespace-nowrap" on:click={closeMobileMenu}>
                 <span>СТРАТЕГИЧЕСКИЙ ПРОЕКТ</span>
             </a>
             <a href="#documents-section" class="block px-4 py-2 rounded-full hover:bg-gray-100 transition whitespace-nowrap" on:click={closeMobileMenu}>

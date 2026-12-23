@@ -25,7 +25,7 @@
 </script>
 
 <div
-        class="flex flex-col justify-between"
+        class="page-top flex flex-col justify-between"
         style="background: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)), url('{sectionBg}'); background-size: cover; background-position: center;">
 
     <div class="max-w-2xl text-left ml-4 md:ml-8 lg:ml-16 mt-16">
